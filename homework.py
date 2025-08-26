@@ -15,3 +15,4 @@ for _ in range(t):
             a = a + b[i]
 
     print(a)
+   
